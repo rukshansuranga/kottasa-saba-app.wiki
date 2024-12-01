@@ -5,3 +5,5 @@ dotnet ef database update
 
 seed data
 
+otnet run /seed --project 'src/IdentityService/IdentityService.csproj'
+
