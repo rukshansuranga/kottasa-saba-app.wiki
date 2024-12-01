@@ -1,0 +1,4 @@
+run migration
+
+seed data
+
